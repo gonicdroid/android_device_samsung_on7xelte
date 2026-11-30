@@ -29,8 +29,6 @@ PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/configs/audio/mixer_paths.xml:$(TARGET_COPY_OUT_VENDOR)/etc/mixer_paths_0.xml
 
 # Fingerprint
-DEVICE_MANIFEST_FILE += device/samsung/universal7870-common/manifest_fingerprint.xml
-
 PRODUCT_PACKAGES += \
     android.hardware.biometrics.fingerprint@2.1-service.samsung \
     libbauthserver

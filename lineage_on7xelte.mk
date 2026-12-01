@@ -43,7 +43,7 @@ PRODUCT_GMS_CLIENTID_BASE := android-samsung
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
     PRIVATE_BUILD_DESC="on7xelteub-user 8.1.0 M1AJQ G610MUBS8CTH4 release-keys" \
-    PRODUCT_NAME="on7xelte"
+    PRODUCT_NAME="on7xelteub"
 
 # Set the build fingerprint
 BUILD_FINGERPRINT := samsung/on7xelteub/on7xelte:8.1.0/M1AJQ/G610MUBS8CTH4:user/release-keys

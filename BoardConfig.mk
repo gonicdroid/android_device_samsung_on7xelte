@@ -24,4 +24,3 @@ BOARD_USERDATAIMAGE_PARTITION_SIZE := 10737418240
 
 # Fingerprint
 DEVICE_MANIFEST_FILE += device/samsung/universal7870-common/manifest_fingerprint.xml
-TARGET_SEC_FP_USES_PERCENTAGE_SAMPLES := true

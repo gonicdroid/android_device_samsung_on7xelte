@@ -21,6 +21,3 @@ TARGET_OTA_ASSERT_DEVICE := on7xelte,on7xeltektt,on7xeltelgt,on7xelteskt
 
 # Partitions
 BOARD_USERDATAIMAGE_PARTITION_SIZE := 10737418240
-
-# Fingerprint
-DEVICE_MANIFEST_FILE += device/samsung/universal7870-common/manifest_fingerprint.xml

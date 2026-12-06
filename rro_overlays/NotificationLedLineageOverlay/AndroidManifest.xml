@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.samsung.on7xelte.overlay.lineage.led">
+
+    <overlay
+        android:isStatic="true"
+        android:priority="100"
+        android:requiredSystemPropertyName="ro.boot.led_notification"
+        android:requiredSystemPropertyValue="true"
+        android:targetPackage="lineageos.platform" />
+</manifest>

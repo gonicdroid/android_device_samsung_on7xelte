@@ -16,6 +16,9 @@ TARGET_SCREEN_HEIGHT := 1920
 # Kernel
 TARGET_KERNEL_CONFIG := exynos7870-on7xelte_defconfig
 
+# Lights
+TARGET_SPECIFIC_HEADER_PATH := $(DEVICE_PATH)/include $(COMMON_PATH)/include
+
 # OTA assertions
 TARGET_OTA_ASSERT_DEVICE := on7xelte,on7xeltektt,on7xeltelgt,on7xelteskt
 

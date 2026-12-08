@@ -30,15 +30,15 @@ $(call inherit-product, vendor/samsung/on7xelte/on7xelte-vendor.mk)
 # Inherit device-specific configuration
 $(call inherit-product, device/samsung/on7xelte/device.mk)
 
-# Inherit some common Lineage stuff.
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+# Inherit some common QASSA stuff.
+$(call inherit-product, vendor/qassa/config/common_full_phone.mk)
 
 # Device identifiers. These must come after all inclusions.
 PRODUCT_DEVICE := on7xelte
 PRODUCT_MODEL := SM-G610
 PRODUCT_BRAND := samsung
 PRODUCT_MANUFACTURER := Samsung
-PRODUCT_NAME := lineage_on7xelte
+PRODUCT_NAME := qassa_on7xelte
 PRODUCT_GMS_CLIENTID_BASE := android-samsung
 
 PRODUCT_BUILD_PROP_OVERRIDES += \

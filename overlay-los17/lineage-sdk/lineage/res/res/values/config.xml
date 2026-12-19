@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- RGB notification + RGB battery + pulsating + battery LED (1 + 2 + 8 + 64 = 75) -->
+    <integer name="config_deviceLightCapabilities">75</integer>
+</resources>

@@ -36,7 +36,15 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.fingerprint.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.fingerprint.xml
 
-# Notification LED (conditional RROs for variants with RGB LED)
+# Notification LED
+ifeq ($(PLATFORM_SDK_VERSION),29)
+# LineageOS 17.1 (Android 10) does not support static RROs targeting
+# lineageos.platform or requiredSystemPropertyName in idmap2 scan.
+# Use a static product overlay on Android 10 so it overrides universal7870-common.
+PRODUCT_PACKAGE_OVERLAYS += $(DEVICE_PATH)/overlay-los17
+else
+# Conditional RROs for variants with RGB LED (LineageOS 18.1+)
 PRODUCT_PACKAGES += \
     NotificationLedFrameworkOverlay \
     NotificationLedLineageOverlay
+endif

@@ -2,4 +2,7 @@
 <resources>
     <!-- LiveDisplay -->
     <bool name="config_enableLiveDisplay">false</bool>
+
+    <!-- Burn-in protection (not needed on LCD panel) -->
+    <bool name="config_enableBurnInProtection">false</bool>
 </resources>

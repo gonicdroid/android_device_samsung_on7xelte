@@ -16,8 +16,8 @@
 
 DEVICE_PATH := device/samsung/on7xelte
 
-# Device Overlay
-DEVICE_PACKAGE_OVERLAYS += $(DEVICE_PATH)/overlay
+# Device Overlay (use PRODUCT_PACKAGE_OVERLAYS to take priority over universal7870-common)
+PRODUCT_PACKAGE_OVERLAYS += $(DEVICE_PATH)/overlay
 
 # Screen density (1080x1920, 420 dpi)
 PRODUCT_AAPT_PREF_CONFIG := xxhdpi
